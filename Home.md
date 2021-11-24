@@ -9,4 +9,5 @@
 - 11.24(수) - 민철
   - [BFS/DFS - 타겟 넘버](https://programmers.co.kr/learn/courses/30/lessons/43165)
   - 디렉토리 이름: `bfs-dfs/target-number/`
+  - 브랜치: `target-number/<닉네임>`
   - PR 제목: `[이름] 타겟 넘버`
