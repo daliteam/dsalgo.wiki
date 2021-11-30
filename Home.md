@@ -1,5 +1,5 @@
 ## 오늘의 문제
-- 12.01(월) - 재영
+- 12.01(수) - 재영
   - [게임 맵 최단거리](https://programmers.co.kr/learn/courses/30/lessons/1844)
   - 디렉토리: `bfs-dfs/map-min-cost`
   - 브랜치: `bfs-dfs/map-min-cost/<닉네임>`
