@@ -1,11 +1,17 @@
 ## 오늘의 문제
+- 12.03(금) - 진환
+  - [게임 맵 최단거리](https://programmers.co.kr/learn/courses/30/lessons/60058?language=javascript)
+  - 디렉토리: `bracket-change`
+  - 브랜치: `bracket-change/<닉네임>`
+  - PR 제목: `[이름] 괄호 변환`
+
+## 지난 문제
 - 12.01(수) - 재영
   - [게임 맵 최단거리](https://programmers.co.kr/learn/courses/30/lessons/1844)
   - 디렉토리: `bfs-dfs/map-min-cost`
   - 브랜치: `bfs-dfs/map-min-cost/<닉네임>`
   - PR 제목: `[이름] 게임 맵 최단거리`
 
-## 지난 문제
 - 11.29(월) - 진환
   - [네트워크](https://programmers.co.kr/learn/courses/30/lessons/43162?language=javascript)
   - 디렉토리: `bfs-dfs/network`
