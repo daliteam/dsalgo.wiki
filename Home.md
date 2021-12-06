@@ -1,5 +1,5 @@
 ## 오늘의 문제
-- 12.06(월) - 미란
+- 12.06(월 ~ 수) - 미란
   - [거리두기 확인하기](https://programmers.co.kr/learn/courses/30/lessons/81302)
   - 디렉토리: `checking-places`
   - 브랜치: `checking-places/<닉네임>`
