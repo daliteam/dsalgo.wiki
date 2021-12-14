@@ -1,5 +1,5 @@
 ## 오늘의 문제
-- 12.13(월) - 진환
+- 12.13(월 ~ 수) - 진환
   - [메뉴 리뉴얼](https://programmers.co.kr/learn/courses/30/lessons/72411?language=javascript)
   - 디렉토리: `menu-renewal`
   - 브랜치: `menu-renewal/<닉네임>`
