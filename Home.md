@@ -1,12 +1,17 @@
 ## 오늘의 문제
+- 12.17(금) - 재영
+  - [튜플](https://programmers.co.kr/learn/courses/30/lessons/64065)
+  - 디렉토리: `tuple`
+  - 브랜치: `tuple/<닉네임>`
+  - PR 제목: `[이름] 튜플`
+
+## 지난 문제
 - 12.13(월 ~ 수) - 진환
   - [메뉴 리뉴얼](https://programmers.co.kr/learn/courses/30/lessons/72411?language=javascript)
   - 디렉토리: `menu-renewal`
   - 브랜치: `menu-renewal/<닉네임>`
   - PR 제목: `[이름] 메뉴 리뉴얼`
 
-
-## 지난 문제
 - 12.10(금) - 재영
   - [비밀지도](https://programmers.co.kr/learn/courses/30/lessons/17681)
   - 디렉토리: `secret-map`
