@@ -1,11 +1,16 @@
 ## 오늘의 문제
+- 12.31(금) - 푸름
+  - [n진수 게임](https://programmers.co.kr/learn/courses/30/lessons/17687)
+  - 디렉토리: `n-base`
+  - 브랜치: `n-base/<닉네임>`
+  - PR 제목: `[이름] n진수 게임`
+
+## 지난 문제
 - 12.29(수) - 재영
   - [캐시](https://programmers.co.kr/learn/courses/30/lessons/17680)
   - 디렉토리: `cash`
   - 브랜치: `cash/<닉네임>`
   - PR 제목: `[이름] 캐시`
-
-## 지난 문제
 - 12.17(금) - 재영
   - [튜플](https://programmers.co.kr/learn/courses/30/lessons/64065)
   - 디렉토리: `tuple`
