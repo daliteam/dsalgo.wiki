@@ -1,5 +1,5 @@
 ## 오늘의 문제
-- 12.31(금) - 푸름
+- 01.03(월) - 재영
   - [경주로 건설](https://programmers.co.kr/learn/courses/30/lessons/67259)
   - 디렉토리: `build-race-road`
   - 브랜치: `build-race-road/<닉네임>`
