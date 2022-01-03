@@ -1,11 +1,16 @@
 ## 오늘의 문제
+- 01.05(수) - 종현
+  - [오픈채팅방](https://programmers.co.kr/learn/courses/30/lessons/42888)
+  - 디렉토리: `open-chat`
+  - 브랜치: `open-chat/<닉네임>`
+  - PR 제목: `[이름] 오픈채팅방`
+
+## 지난 문제
 - 01.03(월) - 재영
   - [경주로 건설](https://programmers.co.kr/learn/courses/30/lessons/67259)
   - 디렉토리: `build-race-road`
   - 브랜치: `build-race-road/<닉네임>`
   - PR 제목: `[이름] 경주로 건설`
-
-## 지난 문제
 - 12.31(금) - 푸름
   - [n진수 게임](https://programmers.co.kr/learn/courses/30/lessons/17687)
   - 디렉토리: `n-base`
