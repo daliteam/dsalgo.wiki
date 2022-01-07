@@ -1,12 +1,17 @@
 ## 오늘의 문제
+- 01.10(월) - 소정
+  - [프렌즈 4블록](https://programmers.co.kr/learn/courses/30/lessons/17679)
+  - 디렉토리: `friends-4block`
+  - 브랜치: `friends-4block/<닉네임>`
+  - PR 제목: `[이름] 프렌즈 4블록`
+
+## 지난 문제
 - 01.07(금) - 진환
   - [파일명 정렬](https://programmers.co.kr/learn/courses/30/lessons/17686?language=javascript)
   - 디렉토리: `file-sort`
   - 브랜치: `file-sort/<닉네임>`
   - PR 제목: `[이름] 파일명 정렬`
 
-
-## 지난 문제
 - 01.05(수) - 종현
   - [오픈채팅방](https://programmers.co.kr/learn/courses/30/lessons/42888)
   - 디렉토리: `open-chat`
