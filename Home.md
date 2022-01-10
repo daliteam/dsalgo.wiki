@@ -1,11 +1,17 @@
 ## 오늘의 문제
+- 01.12(수) - 푸름
+  - [순위 검색](https://programmers.co.kr/learn/courses/30/lessons/72412)
+  - 디렉토리: `search-rank`
+  - 브랜치: `search-rank/<닉네임>`
+  - PR 제목: `[이름] 순위 검색`
+
+## 지난 문제
 - 01.10(월) - 소정
   - [프렌즈 4블록](https://programmers.co.kr/learn/courses/30/lessons/17679)
   - 디렉토리: `friends-4block`
   - 브랜치: `friends-4block/<닉네임>`
   - PR 제목: `[이름] 프렌즈 4블록`
 
-## 지난 문제
 - 01.07(금) - 진환
   - [파일명 정렬](https://programmers.co.kr/learn/courses/30/lessons/17686?language=javascript)
   - 디렉토리: `file-sort`
