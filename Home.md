@@ -1,6 +1,6 @@
 ## 오늘의 문제
 
-- 01.14(금) - 진환
+- 01.17(금) - 진환
   - [셔틀버스](https://programmers.co.kr/learn/courses/30/lessons/17678?language=javascript)
   - 디렉토리: `shuttle-bus`
   - 브랜치: `shuttle-bus/<닉네임>`
