@@ -1,11 +1,19 @@
 ## 오늘의 문제
+
+- 01.14(금) - 진환
+  - [셔틀버스](https://programmers.co.kr/learn/courses/30/lessons/17678?language=javascript)
+  - 디렉토리: `shuttle-bus`
+  - 브랜치: `shuttle-bus/<닉네임>`
+  - PR 제목: `[이름] 셔틀버스`
+
+## 지난 문제
+
 - 01.14(금) - 소정
   - [압축](https://programmers.co.kr/learn/courses/30/lessons/17684)
   - 디렉토리: `compress`
   - 브랜치: `compress/<닉네임>`
   - PR 제목: `[이름] 압축`
 
-## 지난 문제
 - 01.12(수) - 푸름
   - [순위 검색](https://programmers.co.kr/learn/courses/30/lessons/72412)
   - 디렉토리: `search-rank`
