@@ -1,12 +1,19 @@
 ## 오늘의 문제
 
+- 01.21(금) - 푸름
+  - [주차 요금 계산](https://programmers.co.kr/learn/courses/30/lessons/92341)
+  - 디렉토리: `parking-fee`
+  - 브랜치: `parking-fee/<닉네임>`
+  - PR 제목: `[이름] 주차 요금 계산`
+
+
+## 지난 문제
+
 - 01.17(금) - 진환
   - [셔틀버스](https://programmers.co.kr/learn/courses/30/lessons/17678?language=javascript)
   - 디렉토리: `shuttle-bus`
   - 브랜치: `shuttle-bus/<닉네임>`
   - PR 제목: `[이름] 셔틀버스`
-
-## 지난 문제
 
 - 01.14(금) - 소정
   - [압축](https://programmers.co.kr/learn/courses/30/lessons/17684)
