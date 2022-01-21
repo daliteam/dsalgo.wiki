@@ -1,5 +1,5 @@
 ## 오늘의 문제
-archery competition
+
 - 01.24(월) - 소정
   - [양궁 대회](https://programmers.co.kr/learn/courses/30/lessons/92342)
   - 디렉토리: `archery-competition`
