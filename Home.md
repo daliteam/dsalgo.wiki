@@ -1,13 +1,18 @@
 ## 오늘의 문제
+archery competition
+- 01.24(월) - 소정
+  - [양궁 대회](https://programmers.co.kr/learn/courses/30/lessons/92342)
+  - 디렉토리: `archery-competition`
+  - 브랜치: `archery-competition/<닉네임>`
+  - PR 제목: `[이름] 양궁 대회`
 
+
+## 지난 문제
 - 01.21(금) - 푸름
   - [주차 요금 계산](https://programmers.co.kr/learn/courses/30/lessons/92341)
   - 디렉토리: `parking-fee`
   - 브랜치: `parking-fee/<닉네임>`
   - PR 제목: `[이름] 주차 요금 계산`
-
-
-## 지난 문제
 
 - 01.17(금) - 진환
   - [셔틀버스](https://programmers.co.kr/learn/courses/30/lessons/17678?language=javascript)
