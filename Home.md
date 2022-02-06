@@ -1,13 +1,20 @@
 ## 오늘의 문제
 
-- 01.24(월) - 소정
-  - [양궁 대회](https://programmers.co.kr/learn/courses/30/lessons/92342)
+- 02.08(월) - 진환
+  - [양궁 대회](https://programmers.co.kr/learn/courses/30/lessons/64062?language=javascript)
   - 디렉토리: `archery-competition`
   - 브랜치: `archery-competition/<닉네임>`
   - PR 제목: `[이름] 양궁 대회`
 
 
 ## 지난 문제
+
+- 01.24(월) - 소정
+  - [양궁 대회](https://programmers.co.kr/learn/courses/30/lessons/92342)
+  - 디렉토리: `archery-competition`
+  - 브랜치: `archery-competition/<닉네임>`
+  - PR 제목: `[이름] 양궁 대회`
+
 - 01.21(금) - 푸름
   - [주차 요금 계산](https://programmers.co.kr/learn/courses/30/lessons/92341)
   - 디렉토리: `parking-fee`
