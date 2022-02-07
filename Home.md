@@ -1,13 +1,19 @@
 ## 오늘의 문제
 
-- 02.08(월) - 진환
+- 02.09(수) - 소정
+  - [입국심사](https://programmers.co.kr/learn/courses/30/lessons/43238)
+  - 디렉토리: `immigration`
+  - 브랜치: `immigration/<닉네임>`
+  - PR 제목: `[이름] 입국심사`
+
+
+## 지난 문제
+
+- 02.07(월) - 진환
   - [징검다리 건너기](https://programmers.co.kr/learn/courses/30/lessons/64062?language=javascript)
   - 디렉토리: `passing-stepping-stone`
   - 브랜치: `passing-stepping-stone/<닉네임>`
   - PR 제목: `[이름] 징검다리 건너기`
-
-
-## 지난 문제
 
 - 01.24(월) - 소정
   - [양궁 대회](https://programmers.co.kr/learn/courses/30/lessons/92342)
