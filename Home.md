@@ -1,13 +1,20 @@
 ## 오늘의 문제
 
+- 02.18(금) - 푸름
+  - [TieRopes](https://app.codility.com/programmers/lessons/16-greedy_algorithms/tie_ropes/)
+  - 디렉토리: `tie-ropes`
+  - 브랜치: `tie-ropes/<닉네임>`
+  - PR 제목: `[이름] TieRopes`
+
+
+
+## 지난 문제
+
 - 02.11(금) - 푸름
   - [불량 사용자](https://programmers.co.kr/learn/courses/30/lessons/64064)
   - 디렉토리: `bad-user`
   - 브랜치: `bad-user/<닉네임>`
   - PR 제목: `[이름] 불량 사용자`
-
-
-## 지난 문제
 
 - 02.09(수) - 소정
   - [입국심사](https://programmers.co.kr/learn/courses/30/lessons/43238)
