@@ -1,12 +1,18 @@
 ## 오늘의 문제
 
+- 03.02(수) - 진환
+  - [디스크 컨트롤러](https://programmers.co.kr/learn/courses/30/lessons/42627?language=javascript)
+  - 디렉토리: `disco-controller`
+  - 브랜치: `disco-controller/<닉네임>`
+  - PR 제목: `[이름] 디스크 컨트롤러`
+
+## 지난 문제
+
 - 02.21(월) - 소정
   - [단어변환](https://programmers.co.kr/learn/courses/30/lessons/43163)
   - 디렉토리: `word-transformation`
   - 브랜치: `word-transformation/<닉네임>`
   - PR 제목: `[이름] 단어변환`
-
-## 지난 문제
 
 - 02.18(금) - 푸름
   - [TieRopes](https://app.codility.com/programmers/lessons/16-greedy_algorithms/tie_ropes/)
