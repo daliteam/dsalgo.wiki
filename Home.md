@@ -1,12 +1,19 @@
 ## 오늘의 문제
 
+- 03.07(수) - 진환
+  - [괄호 회전하기](https://programmers.co.kr/learn/courses/30/lessons/76502?language=javascript)
+  - 디렉토리: `rotate-bracket`
+  - 브랜치: `rotate-bracket/<닉네임>`
+  - PR 제목: `[이름] 괄호 회전하기`
+
+## 지난 문제
+
 - 03.02(수) - 진환
   - [디스크 컨트롤러](https://programmers.co.kr/learn/courses/30/lessons/42627?language=javascript)
   - 디렉토리: `disco-controller`
   - 브랜치: `disco-controller/<닉네임>`
   - PR 제목: `[이름] 디스크 컨트롤러`
 
-## 지난 문제
 
 - 02.21(월) - 소정
   - [단어변환](https://programmers.co.kr/learn/courses/30/lessons/43163)
