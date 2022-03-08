@@ -1,6 +1,6 @@
 ## 오늘의 문제
 
-- 03.09(목) - 진환
+- 03.09(목) - 민철
   - [110 옮기기](https://programmers.co.kr/learn/courses/30/lessons/77886?language=javascript#)
   - 디렉토리: `move-110`
   - 브랜치: `move-110/<닉네임>`
