@@ -1,14 +1,20 @@
 ## 오늘의 문제
 
-- 03.09(목) - 민철
+- 03.11(금) - 소정
+  - [배달](https://programmers.co.kr/learn/courses/30/lessons/12978)
+  - 디렉토리: `delivery`
+  - 브랜치: `delivery/<닉네임>`
+  - PR 제목: `[이름] 배달`
+
+## 지난 문제
+
+- 03.09(수) - 민철
   - [110 옮기기](https://programmers.co.kr/learn/courses/30/lessons/77886?language=javascript#)
   - 디렉토리: `move-110`
   - 브랜치: `move-110/<닉네임>`
   - PR 제목: `[이름] 110 옮기기`
 
-## 지난 문제
-
-- 03.07(수) - 진환
+- 03.07(월) - 진환
   - [괄호 회전하기](https://programmers.co.kr/learn/courses/30/lessons/76502?language=javascript)
   - 디렉토리: `rotate-bracket`
   - 브랜치: `rotate-bracket/<닉네임>`
