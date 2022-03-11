@@ -1,12 +1,19 @@
 ## 오늘의 문제
 
+- 03.14(월) - 민철
+  - [메뉴 리뉴얼](https://programmers.co.kr/learn/courses/30/lessons/72411)
+  - 디렉토리: `menu-renewal`
+  - 브랜치: `menu-renewal/<닉네임>`
+  - PR 제목: `[이름] 메뉴 리뉴얼`
+
+## 지난 문제
+
 - 03.11(금) - 소정
   - [배달](https://programmers.co.kr/learn/courses/30/lessons/12978)
   - 디렉토리: `delivery`
   - 브랜치: `delivery/<닉네임>`
   - PR 제목: `[이름] 배달`
 
-## 지난 문제
 
 - 03.09(수) - 민철
   - [110 옮기기](https://programmers.co.kr/learn/courses/30/lessons/77886?language=javascript#)
