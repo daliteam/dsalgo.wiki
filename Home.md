@@ -1,12 +1,18 @@
 ## 오늘의 문제
 
+- 03.16(월) - 재영
+  - [무지의 먹방 라이브](https://programmers.co.kr/learn/courses/30/lessons/42891)
+  - 디렉토리: `muk-bang`
+  - 브랜치: `muk-bang/<닉네임>`
+  - PR 제목: `[이름] 무지의 먹방 라이브`
+
+## 지난 문제
+
 - 03.14(월) - 민철
   - [메뉴 리뉴얼](https://programmers.co.kr/learn/courses/30/lessons/72411)
   - 디렉토리: `menu-renewal`
   - 브랜치: `menu-renewal/<닉네임>`
   - PR 제목: `[이름] 메뉴 리뉴얼`
-
-## 지난 문제
 
 - 03.11(금) - 소정
   - [배달](https://programmers.co.kr/learn/courses/30/lessons/12978)
