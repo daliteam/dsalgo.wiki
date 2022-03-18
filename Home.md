@@ -1,6 +1,6 @@
 ## 오늘의 문제
 
-- 03.21(금) - 재영
+- 03.21(월) - 민철
   - [큰 수 만들기](https://programmers.co.kr/learn/courses/30/lessons/42883)
   - 디렉토리: `big-number`
   - 브랜치: `big-number/<닉네임>`
