@@ -1,12 +1,18 @@
 ## 오늘의 문제
 
-- 03.16(월) - 재영
+- 03.21(금) - 재영
+  - [큰 수 만들기](https://programmers.co.kr/learn/courses/30/lessons/42883)
+  - 디렉토리: `big-number`
+  - 브랜치: `big-number/<닉네임>`
+  - PR 제목: `[이름] 큰 수 만들기`
+
+## 지난 문제
+
+- 03.18(금) - 재영
   - [무지의 먹방 라이브](https://programmers.co.kr/learn/courses/30/lessons/42891)
   - 디렉토리: `muk-bang`
   - 브랜치: `muk-bang/<닉네임>`
   - PR 제목: `[이름] 무지의 먹방 라이브`
-
-## 지난 문제
 
 - 03.14(월) - 민철
   - [메뉴 리뉴얼](https://programmers.co.kr/learn/courses/30/lessons/72411)
